@@ -7,7 +7,7 @@
 * [Quandl: Datasets for financial Economics](https://www.quandl.com/)
 * [Time Series analysis in Python](https://www.youtube.com/watch?v=0NkKq7AGYaQ&t=282s)
 * [Applied Time Series Econometrics in Python and R](https://www.youtube.com/watch?v=tJ-O3hk1vRw)
-* [Time Series Forecasting using Statistical and Machine Learning Models](https://www.youtube.com/watch?v=tJ-O3hk1vRw)
+* [Time Series Forecasting using Statistical and Machine Learning Models](https://www.youtube.com/watch?v=_vQ0W_qXMxk&t=362s)
 
 
 
